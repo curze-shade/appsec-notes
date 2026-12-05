@@ -1,0 +1,34 @@
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Python & Pwntools
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.env
+*.egg-info/
+.pytest_cache/
+# temp debug pwntools/gdb
+core
+core.*
+peda-session-*.txt
+.gdb_history
+
+# C / C++ Compiled binaries & objects
+*.o
+*.obj
+*.exe
+*.out
+*.app
+*.so
+*.dylib
+*.dll
+build/
+bin/
